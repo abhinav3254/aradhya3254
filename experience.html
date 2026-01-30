@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#d4af37", // Gold accent
+              "silver": "#C0C0C0",
+              "background-dark": "#0a0c10",
+              "card-dark": "#161b22",
+              "border-dark": "#30363d",
+            },
+            fontFamily: {
+              "display": ["Noto Serif", "serif"],
+              "sans": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply bg-background-dark text-gray-200 font-sans;
+            }
+            h1, h2, h3, .font-serif {
+                @apply font-display;
+            }
+        }
+    </style>
+<title>Aradhya Kumari | Experience Timeline</title>
+</head>
+<body class="bg-background-dark text-[#f0f2f4]">
+<header class="fixed top-0 left-0 w-full z-50 bg-oxford-blue/95 backdrop-blur-md border-b border-white/5 px-6 lg:px-24 py-6">
+<div class="max-w-[1400px] mx-auto flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-8 h-8 flex items-center justify-center border border-gold/40 rounded-full">
+<span class="material-symbols-outlined text-gold text-sm">account_balance</span>
+</div>
+<h2 class="text-white text-lg font-semibold tracking-[0.3em] uppercase">Aradhya Kumari</h2>
+</div>
+<div class="hidden lg:flex flex-1 justify-end gap-12 items-center">
+<nav class="flex items-center gap-10">
+<a class="text-white/60 text-[10px] font-bold tracking-[0.2em] uppercase hover:text-gold transition-colors" href="/index.html">Profile</a>
+<a class="text-white/60 text-[10px] font-bold tracking-[0.2em] uppercase hover:text-gold transition-colors" href="/experience.html">Expertise</a>
+<a class="text-white/60 text-[10px] font-bold tracking-[0.2em] uppercase hover:text-gold transition-colors" href="/skills.html">Skills</a>
+</nav>
+<div class="h-4 w-[1px] bg-white/10 mx-2"></div>
+<button class="px-8 py-2.5 border border-gold/40 text-gold text-[10px] font-bold tracking-[0.2em] uppercase hover:bg-gold hover:text-oxford-blue transition-all duration-500">
+                        Curriculum Vitae
+                    </button>
+</div>
+<div class="lg:hidden text-gold cursor-pointer" id="menu-btn">
+  <span class="material-symbols-outlined text-3xl">menu</span>
+</div>
+</div>
+</header>
+<!-- Mobile Menu -->
+<div id="mobile-menu"
+     class="fixed inset-0 z-40 bg-oxford-blue/95 backdrop-blur-xl hidden lg:hidden flex-col pt-32 px-8">
+
+  <nav class="flex flex-col gap-10 text-center">
+    <a href="/index.html"
+       class="text-white text-sm font-bold tracking-[0.3em] uppercase hover:text-gold transition">
+      Profile
+    </a>
+    <a href="/experience.html"
+       class="text-white text-sm font-bold tracking-[0.3em] uppercase hover:text-gold transition">
+      Expertise
+    </a>
+    <a href="/skills.html"
+       class="text-white text-sm font-bold tracking-[0.3em] uppercase hover:text-gold transition">
+      Skills
+    </a>
+
+    <div class="h-px w-20 bg-gold/30 mx-auto my-6"></div>
+
+    <button
+      class="mx-auto px-10 py-4 border border-gold text-gold text-xs font-bold tracking-[0.3em] uppercase hover:bg-gold hover:text-oxford-blue transition-all">
+      Curriculum Vitae
+    </button>
+  </nav>
+</div>
+<main class="max-w-[960px] mx-auto px-6 py-20">
+<div class="text-center mb-20">
+<h1 class="text-4xl md:text-5xl font-bold mb-6 tracking-tight text-white">Professional Experience</h1>
+<div class="h-1 w-20 bg-primary mx-auto mb-6"></div>
+<p class="text-gray-400 max-w-2xl mx-auto text-lg italic">
+            Intern specializing in litigation. A chronological overview of my legal journey across India's judicial landscape.
+        </p>
+</div>
+<div class="flex items-center gap-3 mb-12 border-b border-border-dark pb-6">
+<span class="material-symbols-outlined text-primary text-3xl">history_edu</span>
+<h2 class="text-2xl font-bold tracking-tight text-white uppercase">Career Journey</h2>
+</div>
+<div class="relative">
+<div class="absolute left-5 top-0 bottom-0 w-[1px] bg-gradient-to-b from-primary/50 via-silver/30 to-transparent"></div>
+<div class="relative pl-14 pb-16">
+<div class="absolute left-0 top-1 size-10 rounded-full bg-background-dark border-2 border-primary flex items-center justify-center text-primary shadow-[0_0_15px_rgba(212,175,55,0.2)] z-10">
+<span class="material-symbols-outlined text-xl">gavel</span>
+</div>
+<div class="flex flex-col md:flex-row md:items-start justify-between gap-4 mb-4">
+<div>
+<h3 class="text-2xl font-bold text-white mb-1">Intern, District Court Lucknow</h3>
+<div class="flex items-center gap-2 text-gray-400 text-sm">
+<span class="material-symbols-outlined text-base text-silver">location_on</span>
+<span class="text-gray-300">Lucknow, Uttar Pradesh</span>
+</div>
+</div>
+<div class="inline-flex items-center border border-primary/30 text-primary px-4 py-1.5 rounded-full text-xs font-bold whitespace-nowrap self-start bg-primary/5">
+                    March 2024 - April 2024
+                </div>
+</div>
+<div class="bg-card-dark rounded-xl p-8 border border-border-dark shadow-2xl">
+<p class="text-gray-300 leading-relaxed mb-6 border-l-2 border-primary pl-4 italic">
+                    Lead associate for civil litigation matters, focusing on trial court procedures and appellate filings.
+                </p>
+<ul class="space-y-4">
+<li class="flex items-start gap-3 text-sm text-gray-400">
+<span class="material-symbols-outlined text-primary text-xl">ink_pen</span>
+<span>Drafting of complex petitions, affidavits, and legal notices for diverse civil suits.</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-gray-400">
+<span class="material-symbols-outlined text-primary text-xl">balance</span>
+<span>Conducting trial court proceedings, including examination-in-chief and cross-examinations.</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-gray-400">
+<span class="material-symbols-outlined text-primary text-xl">group</span>
+<span>Client counseling and strategy development for property and family law disputes.</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="relative pl-14 pb-16">
+<div class="absolute left-0 top-1 size-10 rounded-full bg-background-dark border-2 border-silver flex items-center justify-center text-silver shadow-[0_0_15px_rgba(192,192,192,0.1)] z-10">
+<span class="material-symbols-outlined text-xl">apartment</span>
+</div>
+<div class="flex flex-col md:flex-row md:items-start justify-between gap-4 mb-4">
+<div>
+<h3 class="text-2xl font-bold text-white mb-1">Associate, St. Thomas Legal Associates</h3>
+<div class="flex items-center gap-2 text-gray-400 text-sm">
+<span class="material-symbols-outlined text-base text-silver">location_on</span>
+<span class="text-gray-300">Hyderabad, Telangana</span>
+</div>
+</div>
+<div class="inline-flex items-center border border-silver/30 text-silver px-4 py-1.5 rounded-full text-xs font-bold whitespace-nowrap self-start bg-silver/5">
+                    May 2024 - June 2024
+                </div>
+</div>
+<div class="bg-card-dark rounded-xl p-8 border border-border-dark shadow-xl">
+<p class="text-gray-300 leading-relaxed mb-6 border-l-2 border-silver pl-4 italic">
+                    Specialized in corporate litigation and alternative dispute resolution for technology and real estate firms.
+                </p>
+<ul class="space-y-4">
+<li class="flex items-start gap-3 text-sm text-gray-400">
+<span class="material-symbols-outlined text-silver text-xl">description</span>
+<span>Drafted comprehensive legal briefs for High Court proceedings and arbitration hearings.</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-gray-400">
+<span class="material-symbols-outlined text-silver text-xl">search</span>
+<span>Conducted exhaustive case law research using SCC Online and Manupatra for landmark judgments.</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-gray-400">
+<span class="material-symbols-outlined text-silver text-xl">handshake</span>
+<span>Assisted senior partners in commercial contract negotiations and due diligence reports.</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="relative pl-14">
+<div class="absolute left-0 top-1 size-10 rounded-full bg-background-dark border-2 border-silver/50 flex items-center justify-center text-silver/70 z-10">
+<span class="material-symbols-outlined text-xl">school</span>
+</div>
+<div class="flex flex-col md:flex-row md:items-start justify-between gap-4 mb-4">
+<div>
+<h3 class="text-2xl font-bold text-white mb-1">Legal Intern, District Court Darbhanga</h3>
+<div class="flex items-center gap-2 text-gray-400 text-sm">
+<span class="material-symbols-outlined text-base text-silver">location_on</span>
+<span class="text-gray-300">Darbhanga, Bihar</span>
+</div>
+</div>
+<div class="inline-flex items-center border border-border-dark text-gray-400 px-4 py-1.5 rounded-full text-xs font-bold whitespace-nowrap self-start">
+                    July 2024 - Present
+                </div>
+</div>
+<div class="bg-card-dark rounded-xl p-8 border border-border-dark">
+<p class="text-gray-300 leading-relaxed mb-6 border-l-2 border-gray-600 pl-4 italic">
+                    Foundational experience in criminal and civil litigation procedures under the guidance of the Public Prosecutor.
+                </p>
+<ul class="space-y-4">
+<li class="flex items-start gap-3 text-sm text-gray-400">
+<span class="material-symbols-outlined text-gray-500 text-xl">visibility</span>
+<span>Observed daily courtroom procedures and maintained case diaries for pending litigations.</span>
+</li>
+<li class="flex items-start gap-3 text-sm text-gray-400">
+<span class="material-symbols-outlined text-gray-500 text-xl">menu_book</span>
+<span>Assisted in the preparation of summary evidence and witness statements.</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="mt-32">
+<h2 class="text-2xl font-bold tracking-tight px-4 pb-6 border-b border-border-dark mb-10 text-white uppercase">Core Competencies</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-4">
+<div class="flex flex-col gap-4 rounded-xl border border-border-dark bg-card-dark p-8 hover:border-primary/50 transition-colors group">
+<div class="text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl">edit_document</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-white text-lg font-bold">Legal Drafting</h3>
+<p class="text-gray-400 text-sm leading-relaxed">
+                        Expertise in drafting SLPs, Writ Petitions, and Commercial Contracts with precision and legal rigor.
+                    </p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl border border-border-dark bg-card-dark p-8 hover:border-silver/50 transition-colors group">
+<div class="text-silver group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl">search_insights</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-white text-lg font-bold">Case Research</h3>
+<p class="text-gray-400 text-sm leading-relaxed">
+                        Proficient in finding precedents and statutory interpretations across major legal databases like SCC and Manupatra.
+                    </p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-xl border border-border-dark bg-card-dark p-8 hover:border-primary/50 transition-colors group">
+<div class="text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl">record_voice_over</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-white text-lg font-bold">Advocacy</h3>
+<p class="text-gray-400 text-sm leading-relaxed">
+                        Strong oral advocacy skills developed through consistent courtroom appearances and client representation.
+                    </p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-32 text-center bg-gradient-to-b from-card-dark to-background-dark rounded-3xl p-16 border border-border-dark relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary to-transparent opacity-50"></div>
+<h2 class="text-3xl font-bold mb-6 text-white">Seeking Professional Legal Counsel?</h2>
+<p class="text-gray-400 mb-10 text-lg max-w-xl mx-auto">Available for consultation regarding civil, criminal, and corporate litigation matters.</p>
+<div class="flex flex-col sm:flex-row gap-6 justify-center">
+<button class="bg-primary hover:bg-white text-background-dark font-bold py-4 px-10 rounded shadow-[0_0_20px_rgba(212,175,55,0.3)] transition-all uppercase tracking-widest text-sm">
+                Get in Touch
+            </button>
+<button class="border border-border-dark text-white font-bold py-4 px-10 rounded hover:bg-white/5 transition-all uppercase tracking-widest text-sm">
+                View Practice Areas
+            </button>
+</div>
+</div>
+</main>
+<footer class="relative z-10 w-full bg-charcoal border-t border-gold/10 px-6 lg:px-24 py-24">
+<div class="max-w-[1400px] mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-20">
+<div class="md:col-span-5 space-y-10">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 flex items-center justify-center border border-gold/30 rounded-full">
+<svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 200 200">
+<path d="M100,10 L110,40 L90,40 Z M90,40 L110,40 L115,150 L85,150 Z"></path>
+</svg>
+</div>
+<h2 class="text-white text-xl font-semibold tracking-[0.4em] uppercase">Aradhya Kumari</h2>
+</div>
+<p class="text-white/40 font-sans text-sm leading-relaxed font-light max-w-sm">
+                            Advocate at law, specializing in litigation and dispute resolution. Serving the legal community with excellence, ethics, and unwavering dedication.
+                        </p>
+<div class="flex gap-10">
+<a class="text-gold hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">alternate_email</span></a>
+<a class="text-gold hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">distance</span></a>
+<a class="text-gold hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">call</span></a>
+</div>
+</div>
+<div class="md:col-span-7 grid grid-cols-2 lg:grid-cols-3 gap-12 font-sans">
+<div class="space-y-6">
+<h4 class="text-white text-[10px] font-bold uppercase tracking-[0.3em]">Quick Links</h4>
+<ul class="space-y-4">
+<li><a class="text-white/40 hover:text-gold text-xs transition-colors" href="#">About the Advocate</a></li>
+<li><a class="text-white/40 hover:text-gold text-xs transition-colors" href="#">Practice Areas</a></li>
+<li><a class="text-white/40 hover:text-gold text-xs transition-colors" href="#">Significant Briefs</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="text-white text-[10px] font-bold uppercase tracking-[0.3em]">Chambers</h4>
+<ul class="space-y-4">
+<li class="text-white/40 text-xs leading-relaxed">
+                                    District Court<br/>
+                                    Darbhanga, Bihar 846004
+                                </li>
+<li class="text-white/40 text-xs">
+                                    aradhya3254@gmail.com
+                                </li>
+</ul>
+</div>
+</div>
+</div>
+<div class="mt-32 pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-white/20 font-sans text-[9px] font-bold tracking-[0.3em] uppercase">© 2026 Aradhya Kumari — Counsel at Law</p>
+<div class="flex gap-12">
+<a class="text-white/20 hover:text-gold font-sans text-[9px] font-bold tracking-[0.3em] uppercase transition-colors" href="#">Privacy</a>
+<a class="text-white/20 hover:text-gold font-sans text-[9px] font-bold tracking-[0.3em] uppercase transition-colors" href="#">Terms</a>
+<a class="text-white/20 hover:text-gold font-sans text-[9px] font-bold tracking-[0.3em] uppercase transition-colors" href="#">Disclaimer</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+  const menuBtn = document.getElementById("menu-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+</script>
+</body></html>

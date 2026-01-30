@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aradhya Kumari | Premium Litigation Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "gold": "#C5A059",
+                        "gold-light": "#E5D1A0",
+                        "oxford-blue": "#0A121E",
+                        "charcoal": "#121212",
+                        "rich-black": "#050505",
+                        "divider-gold": "rgba(197, 160, 89, 0.2)",
+                    },
+                    fontFamily: {
+                        "display": ["Playfair Display", "serif"],
+                        "sans": ["Inter", "sans-serif"]
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply bg-oxford-blue text-slate-200 selection:bg-gold selection:text-oxford-blue;
+            }
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        .ashoka-watermark {
+            opacity: 0.035;
+            pointer-events: none;
+            filter: sepia(1) saturate(2) hue-rotate(10deg);
+        }
+        .gold-border-fine {
+            border: 0.5px solid rgba(197, 160, 89, 0.3);
+        }
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #C5A059 0%, #F5F5DC 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="font-display antialiased scroll-smooth">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden bg-oxford-blue">
+<div class="fixed inset-0 flex items-center justify-center z-0 overflow-hidden">
+<svg class="ashoka-watermark w-[800px] h-auto" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<path d="M100,10 L110,40 L90,40 Z M100,190 L100,160 M80,160 L120,160 L120,170 L80,170 Z M90,40 L110,40 L115,150 L85,150 Z" fill="currentColor"></path>
+<circle cx="100" cy="100" fill="none" r="30" stroke="currentColor" stroke-dasharray="2 2" stroke-width="0.5"></circle>
+</svg>
+</div>
+<header class="fixed top-0 left-0 w-full z-50 bg-oxford-blue/95 backdrop-blur-md border-b border-white/5 px-6 lg:px-24 py-6">
+<div class="max-w-[1400px] mx-auto flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-8 h-8 flex items-center justify-center border border-gold/40 rounded-full">
+<span class="material-symbols-outlined text-gold text-sm">account_balance</span>
+</div>
+<h2 class="text-white text-lg font-semibold tracking-[0.3em] uppercase">Aradhya Kumari</h2>
+</div>
+<div class="hidden lg:flex flex-1 justify-end gap-12 items-center">
+<nav class="flex items-center gap-10">
+<a class="text-white/60 text-[10px] font-bold tracking-[0.2em] uppercase hover:text-gold transition-colors" href="/index.html">Profile</a>
+<a class="text-white/60 text-[10px] font-bold tracking-[0.2em] uppercase hover:text-gold transition-colors" href="/experience.html">Expertise</a>
+<a class="text-white/60 text-[10px] font-bold tracking-[0.2em] uppercase hover:text-gold transition-colors" href="/skills.html">Skills</a>
+</nav>
+<div class="h-4 w-[1px] bg-white/10 mx-2"></div>
+<button class="px-8 py-2.5 border border-gold/40 text-gold text-[10px] font-bold tracking-[0.2em] uppercase hover:bg-gold hover:text-oxford-blue transition-all duration-500">
+                        Curriculum Vitae
+                    </button>
+</div>
+<div class="lg:hidden text-gold cursor-pointer" id="menu-btn">
+  <span class="material-symbols-outlined text-3xl">menu</span>
+</div>
+</div>
+</header>
+<!-- Mobile Menu -->
+<div id="mobile-menu"
+     class="fixed inset-0 z-40 bg-oxford-blue/95 backdrop-blur-xl hidden lg:hidden flex-col pt-32 px-8">
+
+  <nav class="flex flex-col gap-10 text-center">
+    <a href="/index.html"
+       class="text-white text-sm font-bold tracking-[0.3em] uppercase hover:text-gold transition">
+      Profile
+    </a>
+    <a href="/experience.html"
+       class="text-white text-sm font-bold tracking-[0.3em] uppercase hover:text-gold transition">
+      Expertise
+    </a>
+    <a href="/skills.html"
+       class="text-white text-sm font-bold tracking-[0.3em] uppercase hover:text-gold transition">
+      Skills
+    </a>
+
+    <div class="h-px w-20 bg-gold/30 mx-auto my-6"></div>
+
+    <button
+      class="mx-auto px-10 py-4 border border-gold text-gold text-xs font-bold tracking-[0.3em] uppercase hover:bg-gold hover:text-oxford-blue transition-all">
+      Curriculum Vitae
+    </button>
+  </nav>
+</div>
+
+<main class="relative z-10 flex-1 flex flex-col">
+<section class="w-full max-w-[1400px] mx-auto px-6 lg:px-24 pt-32 pb-48 text-center flex flex-col items-center">
+<div class="flex items-center justify-center gap-4 mb-10">
+<div class="h-[0.5px] w-12 bg-gold/50"></div>
+<span class="text-gold font-sans font-medium tracking-[0.4em] text-[10px] uppercase">Upcoming Advocate &amp; Litigation Strategist</span>
+<div class="h-[0.5px] w-12 bg-gold/50"></div>
+</div>
+<h1 class="text-white text-6xl md:text-8xl lg:text-9xl font-light leading-tight mb-12 tracking-tight">
+                    Aradhya <span class="italic font-normal text-gold-gradient">Kumari</span>
+</h1>
+<p class="text-white/50 font-sans text-lg md:text-xl font-light leading-relaxed max-w-2xl mx-auto mb-16">
+                    A legacy of precision in legal advocacy. Specializing in high-stakes litigation with a commitment to national prestige and judicial integrity.
+                </p>
+<div class="flex flex-col sm:flex-row gap-8 font-sans items-center">
+<button class="px-12 py-5 bg-gold text-oxford-blue text-[11px] font-bold tracking-[0.2em] uppercase hover:bg-white transition-all duration-500 shadow-2xl">
+                        Consult Counsel
+                    </button>
+<button class="px-12 py-5 border border-white/10 text-white/80 text-[11px] font-bold tracking-[0.2em] uppercase hover:border-gold hover:text-gold transition-all duration-500">
+                        View Portfolio
+                    </button>
+</div>
+</section>
+<section class="w-full bg-charcoal/50 border-y border-white/5 py-12">
+<div class="max-w-[1400px] mx-auto px-6 lg:px-24 flex flex-wrap justify-between gap-12">
+<div class="flex-1 min-w-[200px] text-center lg:text-left border-r border-white/5 last:border-0">
+<p class="text-gold text-3xl font-light mb-1">Top 50</p>
+<p class="text-white/30 font-sans text-[9px] font-bold uppercase tracking-[0.2em]">National Merit Rank</p>
+</div>
+<div class="flex-1 min-w-[200px] text-center lg:text-left border-r border-white/5 last:border-0">
+<p class="text-white text-3xl font-light mb-1">Darbhanga District Court</p>
+<p class="text-white/30 font-sans text-[9px] font-bold uppercase tracking-[0.2em]">Primary Jurisdiction</p>
+</div>
+<div class="flex-1 min-w-[200px] text-center lg:text-left border-r border-white/5 last:border-0">
+<p class="text-white text-3xl font-light mb-1">Litigation</p>
+<p class="text-white/30 font-sans text-[9px] font-bold uppercase tracking-[0.2em]">Core Specialization</p>
+</div>
+</div>
+</section>
+<section class="w-full py-40 px-6 lg:px-24 flex flex-col items-center bg-oxford-blue">
+<div class="relative max-w-5xl gold-border-fine p-12 md:p-24 bg-charcoal/30 backdrop-blur-sm">
+<div class="absolute top-0 left-0 w-8 h-8 border-t border-l border-gold/40"></div>
+<div class="absolute top-0 right-0 w-8 h-8 border-t border-r border-gold/40"></div>
+<div class="absolute bottom-0 left-0 w-8 h-8 border-b border-l border-gold/40"></div>
+<div class="absolute bottom-0 right-0 w-8 h-8 border-b border-r border-gold/40"></div>
+<div class="flex flex-col items-center gap-12">
+<span class="material-symbols-outlined text-gold/60 text-4xl">menu_book</span>
+<h2 class="text-white text-3xl md:text-4xl font-light tracking-wide text-center uppercase">Professional Philosophy</h2>
+<div class="h-[0.5px] w-24 bg-gold/40"></div>
+<p class="text-white/80 text-2xl md:text-3xl font-light italic leading-relaxed text-center font-display">
+                            "Dedicated to the meticulous practice of law, combining <span class="text-gold font-normal border-b border-gold/30 italic">strategic litigation</span> with academic excellence to deliver outcomes that uphold the highest standards of the Indian Judiciary."
+                        </p>
+<div class="flex flex-wrap justify-center gap-10 mt-6">
+<div class="flex flex-col items-center gap-3">
+<span class="text-gold text-[10px] font-bold tracking-widest uppercase">Research</span>
+<div class="w-6 h-[0.5px] bg-white/20"></div>
+</div>
+<div class="flex flex-col items-center gap-3">
+<span class="text-gold text-[10px] font-bold tracking-widest uppercase">Advocacy</span>
+<div class="w-6 h-[0.5px] bg-white/20"></div>
+</div>
+<div class="flex flex-col items-center gap-3">
+<span class="text-gold text-[10px] font-bold tracking-widest uppercase">Ethics</span>
+<div class="w-6 h-[0.5px] bg-white/20"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="w-full max-w-[1400px] mx-auto px-6 lg:px-24 pb-40 grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+<div class="relative order-2 lg:order-1">
+<div class="absolute -inset-4 border-[0.5px] border-gold/20 translate-x-8 translate-y-8 z-0"></div>
+<div class="relative z-10 w-full aspect-[4/5] bg-center bg-no-repeat bg-cover grayscale hover:grayscale-0 transition-all duration-1000 shadow-[0_0_50px_rgba(0,0,0,0.5)]" style='background-image: url("https://media.gettyimages.com/id/2200020854/photo/justice-hammer-or-gravel.jpg?s=612x612&w=0&k=20&c=D1M5_R6w9vX0LnMSOBHKWOr80pBwvLRQcd4WTAnb5IA=");'>
+<div class="absolute inset-0 bg-gradient-to-t from-oxford-blue via-transparent to-transparent opacity-60"></div>
+</div>
+</div>
+<div class="order-1 lg:order-2 space-y-12">
+<div class="space-y-6">
+<h3 class="text-gold text-[10px] font-bold tracking-[0.4em] uppercase">Core Competencies</h3>
+<h2 class="text-white text-5xl font-light leading-tight">Meticulous Practice. <br/>Proven Results.</h2>
+<p class="text-white/50 font-sans text-lg font-light leading-relaxed">
+                            Aradhya Kumari brings a distinctive approach to the courtroom, blending the rigors of constitutional theory with tactical trial experience. Her practice is built on a foundation of exhaustive research and unwavering client commitment.
+                        </p>
+</div>
+<div class="space-y-10">
+<div class="group cursor-pointer">
+<div class="flex items-baseline justify-between mb-4">
+<h4 class="text-xl font-medium group-hover:text-gold transition-colors">Civil Litigation</h4>
+<span class="material-symbols-outlined text-gold/40 group-hover:translate-x-1 transition-transform">arrow_forward_ios</span>
+</div>
+<div class="h-[0.5px] w-full bg-white/10 group-hover:bg-gold/50 transition-colors"></div>
+</div>
+<div class="group cursor-pointer">
+<div class="flex items-baseline justify-between mb-4">
+<h4 class="text-xl font-medium group-hover:text-gold transition-colors">Constitutional Writs</h4>
+<span class="material-symbols-outlined text-gold/40 group-hover:translate-x-1 transition-transform">arrow_forward_ios</span>
+</div>
+<div class="h-[0.5px] w-full bg-white/10 group-hover:bg-gold/50 transition-colors"></div>
+</div>
+<div class="group cursor-pointer">
+<div class="flex items-baseline justify-between mb-4">
+<h4 class="text-xl font-medium group-hover:text-gold transition-colors">White Collar Defense</h4>
+<span class="material-symbols-outlined text-gold/40 group-hover:translate-x-1 transition-transform">arrow_forward_ios</span>
+</div>
+<div class="h-[0.5px] w-full bg-white/10 group-hover:bg-gold/50 transition-colors"></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="relative z-10 w-full bg-charcoal border-t border-gold/10 px-6 lg:px-24 py-24">
+<div class="max-w-[1400px] mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-20">
+<div class="md:col-span-5 space-y-10">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 flex items-center justify-center border border-gold/30 rounded-full">
+<svg class="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 200 200">
+<path d="M100,10 L110,40 L90,40 Z M90,40 L110,40 L115,150 L85,150 Z"></path>
+</svg>
+</div>
+<h2 class="text-white text-xl font-semibold tracking-[0.4em] uppercase">Aradhya Kumari</h2>
+</div>
+<p class="text-white/40 font-sans text-sm leading-relaxed font-light max-w-sm">
+                            Advocate at law, specializing in litigation and dispute resolution. Serving the legal community with excellence, ethics, and unwavering dedication.
+                        </p>
+<div class="flex gap-10">
+<a class="text-gold hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">alternate_email</span></a>
+<a class="text-gold hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">distance</span></a>
+<a class="text-gold hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">call</span></a>
+</div>
+</div>
+<div class="md:col-span-7 grid grid-cols-2 lg:grid-cols-3 gap-12 font-sans">
+<div class="space-y-6">
+<h4 class="text-white text-[10px] font-bold uppercase tracking-[0.3em]">Quick Links</h4>
+<ul class="space-y-4">
+<li><a class="text-white/40 hover:text-gold text-xs transition-colors" href="#">About the Advocate</a></li>
+<li><a class="text-white/40 hover:text-gold text-xs transition-colors" href="#">Practice Areas</a></li>
+<li><a class="text-white/40 hover:text-gold text-xs transition-colors" href="#">Significant Briefs</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="text-white text-[10px] font-bold uppercase tracking-[0.3em]">Chambers</h4>
+<ul class="space-y-4">
+<li class="text-white/40 text-xs leading-relaxed">
+                                    District Court<br/>
+                                    Darbhanga, Bihar 846004
+                                </li>
+<li class="text-white/40 text-xs">
+                                    aradhya3254@gmail.com
+                                </li>
+</ul>
+</div>
+</div>
+</div>
+<div class="mt-32 pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-white/20 font-sans text-[9px] font-bold tracking-[0.3em] uppercase">© 2026 Aradhya Kumari — Counsel at Law</p>
+<div class="flex gap-12">
+<a class="text-white/20 hover:text-gold font-sans text-[9px] font-bold tracking-[0.3em] uppercase transition-colors" href="#">Privacy</a>
+<a class="text-white/20 hover:text-gold font-sans text-[9px] font-bold tracking-[0.3em] uppercase transition-colors" href="#">Terms</a>
+<a class="text-white/20 hover:text-gold font-sans text-[9px] font-bold tracking-[0.3em] uppercase transition-colors" href="#">Disclaimer</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<script>
+  const menuBtn = document.getElementById("menu-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+</script>
+
+</body></html>
